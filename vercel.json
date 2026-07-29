@@ -1,7 +1,9 @@
 {
+  "regions": ["fra1"],
   "functions": {
     "api/proxy.js": {
-      "maxDuration": 30
+      "maxDuration": 30,
+      "memory": 256
     }
   }
 }
